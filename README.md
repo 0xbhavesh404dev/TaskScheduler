@@ -52,8 +52,8 @@ On startup it **loads all tasks back** from the CSV file — the scheduler remem
 | **Hash Table** (separate chaining via DLL nodes) | `datastructures/hashtable/HashTable.java` | O(1) search, delete and duplicate-name checks by task name |
 | **Doubly Linked List** | `datastructures/linkedlist/DoublyLinkedList.java` | Keeps tasks in insertion order; cheap delete when the hash table gives the node |
 | **Undo Stack** (`UndoAction` snapshots) | `datastructures/stack/UndoStack.java` | Stores before/after task copies so create, delete *and* update can all be undone |
-| **Quick Sort** | `sorting/SortByPriorityUsingQuickSort.java` | Fast in-place sort of priority values |
-| **Merge Sort** | `sorting/SortByDeadlineUsingMergeSort.java` | Stable sort — tasks with equal deadlines keep their order |
+| **Quick Sort** | `datastructures/sorting/SortByPriorityUsingQuickSort.java` | Fast in-place sort of priority values |
+| **Merge Sort** | `datastructures/sorting/SortByDeadlineUsingMergeSort.java` | Stable sort — tasks with equal deadlines keep their order |
 
 Persistence (`filehandling/FileStorage.java`) serializes the list to `data/tasks.csv` (`ID,Task,deadline,TaskTime,Priority,Completed`) and rebuilds both the list and the hash table on the next run.
 
